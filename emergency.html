@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency - Life Bridge</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <h1>🏥 Life Bridge</h1>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="nearby-hospitals.html">Hospitals</a>
+        <a href="ailment-search.html">Ailments</a>
+        <a href="emergency.html">Emergency</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <h2>🚨 Emergency Assistance</h2>
+
+    <p>
+        Quick access to emergency services and medical support.
+    </p>
+
+    <button id="sosButton" class="sos-btn">
+        EMERGENCY SOS
+    </button>
+
+</section>
+
+<section class="features">
+
+    <h2>Emergency Contacts</h2>
+
+    <div class="feature-grid">
+
+        <div class="card">
+            <h3>🚑 Ambulance</h3>
+            <p>108</p>
+            <button onclick="callNumber('108')">
+                Call
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>🚓 Police</h3>
+            <p>112</p>
+            <button onclick="callNumber('112')">
+                Call
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>🔥 Fire Service</h3>
+            <p>101</p>
+            <button onclick="callNumber('101')">
+                Call
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="features">
+
+    <h2>Emergency Instructions</h2>
+
+    <div class="card">
+
+        <ul>
+            <li>Stay calm and assess the situation.</li>
+            <li>Call emergency services immediately.</li>
+            <li>Share your location clearly.</li>
+            <li>Follow instructions from medical personnel.</li>
+            <li>Seek the nearest hospital if necessary.</li>
+        </ul>
+
+    </div>
+
+</section>
+
+<script src="js/emergency.js"></script>
+
+</body>
+</html>
